@@ -1,0 +1,21 @@
+INVITELY STUDIO — PRIMEIRA VERSÃO
+
+1. Extraia a pasta invitely-studio.
+2. Abra a pasta no Visual Studio Code.
+3. Abra o index.html no navegador ou use a extensão Live Server.
+4. Para personalizar o contato, procure no index.html pelo link https://www.instagram.com/ e substitua pelo Instagram ou WhatsApp correto.
+5. As imagens e produtos desta primeira versão são composições gráficas ilustrativas. Depois podemos inserir as imagens reais dos produtos.
+
+Estrutura:
+- index.html
+- css/style.css
+- js/script.js
+- imagens/ (adicione aqui as imagens da marca e dos produtos)
+
+Paleta:
+Verde-oliva: #68734A
+Verde-oliva escuro: #414B31
+Lilás: #C5B4D9
+Off-white: #F7F5EF
+
+Fontes: DM Sans e Playfair Display (carregadas do Google Fonts).
